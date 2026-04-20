@@ -1,0 +1,2 @@
+# rule
+OpenClash custom rules
